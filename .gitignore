@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+/writable/cache/**
+/writable/debugbar/**
+/writable/logs/**
+/writable/session/**
+/writable/uploads/**
