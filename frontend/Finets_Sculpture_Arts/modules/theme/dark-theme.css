@@ -1,0 +1,69 @@
+:root[data-theme="dark"] {
+  --bg: #0a0e16;
+  --sidebar-bg: #0d1320;
+  --card: #111926;
+  --inset: #0c121d;
+  --border: #1e293c;
+  --border-strong: #2a3750;
+  --text: #e8ecf3;
+  --text-muted: #8e9ab0;
+  --gold: #d3a35a;
+  --gold-ink: #1a1206;
+  --gold-bg: #2c2312;
+  --gold-fill: #d3a35a;
+  --red: #ff7b7b;
+  --red-bg: #341a1f;
+  --red-border: #6b2a30;
+  --green: #5fcf8e;
+  --green-bg: #12302a;
+  --blue: #8fb0f5;
+  --blue-bg: #15234a;
+  --purple: #b9a2f0;
+  --purple-bg: #2a2147;
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  color-scheme: dark;
+}
+
+:root[data-theme="dark"] .blogo,
+:root[data-theme="dark"] .ff-logo,
+:root[data-theme="dark"] .ff-mark {
+  filter: none;
+}
+
+:root[data-theme="dark"] .gimg.cast,
+:root[data-theme="dark"] .gimg.paint {
+  background: radial-gradient(ellipse at 50% 100%, #2a3347 0, #121926 75%);
+  color: #8e9ab0;
+}
+:root[data-theme="dark"] .gimg.concept {
+  background:
+    repeating-linear-gradient(0deg, transparent 0 31px, rgba(143, 176, 245, 0.14) 31px 32px),
+    repeating-linear-gradient(90deg, transparent 0 31px, rgba(143, 176, 245, 0.14) 31px 32px),
+    #0c121d;
+  color: #8fb0f5;
+}
+
+:root[data-theme="dark"] .hero .art.artph {
+  background: #1a2233;
+}
+
+.themebtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.themebtn:hover {
+  border-color: var(--border-strong);
+}
+.sf-util .themelink {
+  cursor: pointer;
+}

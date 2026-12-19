@@ -1,0 +1,147 @@
+.pfl {
+  display: grid;
+  gap: 10px;
+}
+.pfr {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--card);
+}
+.pfi {
+  width: 64px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: var(--inset);
+  flex: none;
+}
+.pfm {
+  flex: 1;
+  min-width: 0;
+}
+.pfm small {
+  display: block;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+.pfa {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+@media (max-width: 700px) {
+  .pfr {
+    flex-wrap: wrap;
+  }
+  .pfa {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+.pfth {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.pft {
+  position: relative;
+  width: 96px;
+  height: 120px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.pft.cv {
+  border-color: var(--gold);
+}
+.pft img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.pfx {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.pft span,
+.pfc {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  font-size: 11px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  border: 0;
+  padding: 5px 0;
+  font-family: inherit;
+}
+.pfc {
+  cursor: pointer;
+}
+.orep {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-left: 3px solid var(--gold);
+  background: var(--inset);
+  border-radius: 0 10px 10px 0;
+}
+.orep p {
+  font-size: 13px;
+  margin-top: 4px;
+}
+.crep {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.crep input {
+  flex: 1;
+  min-width: 140px;
+}
+.obar {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  border: 1px dashed var(--gold);
+  border-radius: 12px;
+  background: var(--gold-bg);
+  font-size: 13px;
+}
+.subtag.smp {
+  color: var(--text-muted);
+  border-color: var(--text-muted);
+}
+.form .f .cbx {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+.form .f .cbx input {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}

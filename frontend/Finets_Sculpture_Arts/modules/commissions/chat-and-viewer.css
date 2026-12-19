@@ -1,0 +1,231 @@
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 440px;
+  overflow: auto;
+  padding: 4px 2px;
+}
+.msg {
+  max-width: 78%;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: var(--inset);
+  border: 1px solid var(--border);
+  font-size: 13px;
+}
+.msg small {
+  display: block;
+  color: var(--text-muted);
+  font-size: 10.5px;
+  margin-top: 3px;
+}
+.msg.me {
+  align-self: flex-end;
+  background: var(--gold-bg);
+  border-color: transparent;
+}
+.composer {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.composer input {
+  flex: 1;
+  min-width: 0;
+  background: var(--inset);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0 12px;
+  min-height: 40px;
+  outline: 0;
+}
+.vwr {
+  position: relative;
+  height: 380px;
+  border-radius: 12px;
+  background: radial-gradient(
+    ellipse at 50% 100%,
+    var(--border-strong) 0,
+    var(--inset) 75%
+  );
+  border: 1px solid var(--border);
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+}
+.vwr canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.vwr .vt {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.vwr .vt > * {
+  pointer-events: auto;
+}
+.vwr .vl {
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.seg {
+  display: inline-flex;
+  background: color-mix(in srgb, var(--card) 90%, transparent);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 2px;
+}
+.seg button {
+  border: 0;
+  background: none;
+  color: var(--text-muted);
+  padding: 5px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 12px;
+}
+.seg button[aria-pressed="true"] {
+  background: var(--gold);
+  color: var(--gold-ink);
+  font-weight: 600;
+}
+
+.chat-shots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+.chat-shot {
+  display: grid;
+  gap: 4px;
+  width: 140px;
+  margin: 0;
+}
+.chat-shot img {
+  display: block;
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.chat-shot figcaption {
+  overflow: hidden;
+  color: var(--text-muted);
+  font-size: 10.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.chat-draft {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+.draft-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 200px;
+  padding: 3px 8px 3px 3px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--inset);
+  font-size: 11px;
+}
+.draft-chip img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.draft-chip em {
+  overflow: hidden;
+  font-style: normal;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.draft-chip button {
+  border: 0;
+  background: none;
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+}
+.composer .attach {
+  flex: none;
+  padding: 0 12px;
+}
+
+.msg-tools {
+  display: none;
+  margin-left: 8px;
+}
+.msg:hover .msg-tools,
+.msg:focus-within .msg-tools {
+  display: inline;
+}
+.msg-tools button {
+  border: 0;
+  background: none;
+  color: var(--gold);
+  font-size: 10.5px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.chat-edit {
+  display: flex;
+  gap: 6px;
+}
+.chat-edit input {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+}
+@media (hover: none) {
+  .msg-tools {
+    display: inline;
+  }
+}
+
+.msg-removed {
+  align-self: center;
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-style: italic;
+}
+.edited-tag {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline dotted;
+  cursor: pointer;
+}
+.msg-orig {
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px dashed var(--border-strong);
+  color: var(--text-muted);
+  font-size: 11px;
+}

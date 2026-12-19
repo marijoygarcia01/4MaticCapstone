@@ -1,0 +1,42 @@
+.card.paint {
+  display: grid;
+  gap: 8px;
+}
+.card.paint .tr {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pq-no {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--inset);
+  border: 1px solid var(--border);
+  font: 700 11px var(--font-stencil);
+}
+
+.roles {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+}
+.role {
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.role.mine {
+  border-color: var(--gold);
+}
+.role ul {
+  margin: 6px 0 0;
+  padding-left: 16px;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}

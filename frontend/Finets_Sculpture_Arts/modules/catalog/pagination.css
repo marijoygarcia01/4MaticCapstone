@@ -1,0 +1,55 @@
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 18px 0 4px;
+}
+.pgn {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 8px;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text);
+  font: 600 13px var(--font-stencil);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.pgn:hover:not(:disabled):not(.cur) {
+  background: var(--inset);
+  border-color: var(--border);
+}
+.pgn.cur {
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  background: var(--gold-bg);
+  cursor: default;
+}
+.pgn.arr {
+  font-size: 20px;
+  line-height: 1;
+  border-color: var(--border);
+  background: var(--card);
+}
+.pgn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+.pgd {
+  color: var(--text-muted);
+  padding: 0 2px;
+}
+.pgi {
+  flex-basis: 100%;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 12px;
+  margin-top: 2px;
+}
+.tw + .pager {
+  margin: 12px 0 14px;
+}

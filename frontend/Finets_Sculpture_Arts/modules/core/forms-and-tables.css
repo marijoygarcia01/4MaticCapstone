@@ -1,0 +1,140 @@
+.form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.f {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+.f.w {
+  grid-column: 1/-1;
+}
+.f label {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.f label b {
+  color: var(--red);
+}
+.in,
+.f input,
+.f select,
+.f textarea {
+  background: var(--inset);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 9px 11px;
+  min-height: 40px;
+  width: 100%;
+  outline: 0;
+}
+.f textarea {
+  min-height: 88px;
+  resize: vertical;
+}
+.f input:focus,
+.f select:focus,
+.f textarea:focus {
+  border-color: var(--gold);
+}
+.f.bad input,
+.f.bad select,
+.f.bad textarea,
+.f.bad .drop {
+  border-color: var(--red);
+}
+.err {
+  color: var(--red);
+  font-size: 11.5px;
+  display: none;
+  gap: 5px;
+  align-items: flex-start;
+}
+.f.bad .err {
+  display: flex;
+}
+.hint {
+  color: var(--text-muted);
+  font-size: 11.5px;
+}
+.drop {
+  border: 1.5px dashed var(--border-strong);
+  border-radius: 10px;
+  padding: 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 12.5px;
+  cursor: pointer;
+  background: var(--inset);
+}
+.drop:hover {
+  border-color: var(--gold);
+}
+.files {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+.formfoot {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  grid-column: 1/-1;
+}
+.tw {
+  overflow-x: auto;
+}
+table.t {
+  width: 100%;
+  border-collapse: collapse;
+}
+.t th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--text-muted);
+  font-size: 11.5px;
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+.t td {
+  padding: 11px 12px;
+  border-top: 1px solid var(--border);
+  vertical-align: middle;
+}
+.t tr.sel td {
+  background: var(--inset);
+}
+.t tr.hot td {
+  background: color-mix(in srgb, var(--red-bg) 40%, var(--card));
+}
+.t td.n,
+.t th.n {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.t tr[data-act] {
+  cursor: pointer;
+}
+.t tr[data-act]:hover td {
+  background: var(--inset);
+}
+.muted {
+  color: var(--text-muted);
+}
+.gold {
+  color: var(--gold);
+}
+.red {
+  color: var(--red);
+}
+.grn {
+  color: var(--green);
+}
+.mono {
+  font-variant-numeric: tabular-nums;
+}

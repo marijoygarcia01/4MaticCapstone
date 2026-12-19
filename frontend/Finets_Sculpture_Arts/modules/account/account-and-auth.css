@@ -1,0 +1,245 @@
+.acbtn {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.acbtn:focus-visible,
+.sibtn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.sibtn {
+  white-space: nowrap;
+}
+.umenu {
+  width: 250px;
+  padding: 8px;
+}
+.umenu .who {
+  padding: 10px 10px 8px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 6px;
+}
+.umenu .who b {
+  display: block;
+  font-size: 13.5px;
+}
+.umenu .who small {
+  color: var(--text-muted);
+  font-size: 12px;
+  word-break: break-all;
+}
+.umenu .mi {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 9px;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: 500 13.5px var(--font-stencil);
+  cursor: pointer;
+  text-align: left;
+}
+.umenu .mi:hover {
+  background: var(--inset);
+}
+.umenu .so {
+  color: #d9534f;
+}
+.authc {
+  max-width: 480px;
+  margin: 20px auto;
+  width: 100%;
+}
+.authc h2 {
+  font-size: 24px;
+}
+.authsw {
+  text-align: center;
+  margin-top: 14px;
+  font-size: 13.5px;
+}
+.authsw a {
+  color: var(--gold);
+  cursor: pointer;
+  font-weight: 600;
+}
+.gatec {
+  max-width: 520px;
+  margin: 20px auto;
+  text-align: center;
+  padding: 34px 24px;
+}
+.gatec h2 {
+  font-size: 22px;
+}
+.gatec p {
+  margin: 8px 0 18px;
+}
+.cmgate {
+  margin-top: 12px;
+}
+@media (max-width: 900px) {
+  .sf-head .sibtn.nw {
+    display: none;
+  }
+  .sf-head .acbtn .avatar {
+    display: grid;
+  }
+}
+
+.umenu.mm {
+  display: none;
+}
+@media (max-width: 900px) {
+  .umenu.mm {
+    display: block;
+    top: 58px;
+  }
+  .app .umenu:not(.mm) {
+    display: none;
+  }
+}
+
+.hero .art.artph {
+  overflow: hidden;
+  padding: 0;
+  background: #e9dcbc;
+}
+.hero .art.artph img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+  display: block;
+}
+.hero .art.artph {
+  height: min(440px, 62vw);
+  background: #d9c9a2;
+}
+.hero .art.artph img {
+  object-fit: contain;
+  object-position: 50% 50%;
+}
+@media (max-width: 900px) {
+  .hero .art.artph {
+    height: auto;
+    aspect-ratio: 1/1;
+    max-height: 420px;
+  }
+}
+
+.backrow {
+  margin: 0 0 10px;
+}
+.backrow .btn {
+  gap: 6px;
+}
+.th {
+  position: relative;
+}
+.thx,
+.thc {
+  position: absolute;
+  top: 4px;
+  z-index: 2;
+  cursor: pointer;
+  background: rgba(10, 14, 22, 0.82);
+  color: #fff;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+}
+.thx {
+  right: 4px;
+}
+.thc {
+  left: 4px;
+  width: auto;
+  border-radius: 10px;
+  padding: 0 7px;
+  font-size: 10px;
+  font-weight: 700;
+  height: 20px;
+}
+.thx:hover {
+  background: #c0392b;
+}
+.thc:hover {
+  background: var(--gold);
+  color: #111;
+}
+.ownedit {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border: 1px dashed var(--gold);
+  border-radius: 12px;
+  background: var(--gold-bg);
+}
+.ownedit label.btn {
+  cursor: pointer;
+}
+.ownedit small {
+  flex-basis: 100%;
+}
+
+.pfsearch {
+  max-width: none;
+  margin: 0 0 14px;
+  border-radius: 14px;
+}
+.pfsearch .x {
+  background: none;
+  border: 0;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+.pfsearch .x:hover {
+  background: var(--inset);
+}
+
+.dash-order {
+  display: grid;
+  gap: 10px;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+}
+.dash-order:first-of-type {
+  border-top: 0;
+}
+.dash-order-head,
+.dash-order-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.dash-updates .n {
+  padding: 10px 0;
+  border-top: 1px solid var(--border);
+}
+.dash-updates .n:first-child {
+  border-top: 0;
+}
+.dash-updates .n span {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
